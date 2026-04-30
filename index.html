@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>图片重命名工具</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="box">
+    <h2>图片重命名工具</h2>
+
+    <input type="file" id="fileInput" accept="image/*">
+
+    <p id="fileName"></p>
+
+    <input type="text" id="nameInput" placeholder="输入名字">
+
+    <button onclick="saveFile()">保存到列表</button>
+
+    <p id="count">已保存 0 张</p>
+
+    <button onclick="downloadZip()">全部下载ZIP</button>
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
